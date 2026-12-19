@@ -1,11 +1,12 @@
-﻿using System;
+﻿using ConsoleApp1.Lab4;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 
 namespace ConsoleApp1.lab3
 {
-    internal class RobotGasniczy : Robot
+    public class RobotGasniczy : Robot, IUzupelnialnyWoda
     {
         public int ZapasWody { get; private set; }
 
@@ -18,7 +19,18 @@ namespace ConsoleApp1.lab3
             }
             ZapasWody = zapasWody;
         } // constructor end
+        public void UzupelnijWode(int litry)
+        {
+            if (litry < 1 || litry > 20)
+            {
+                throw new ArgumentOutOfRangeException("Uzuełnienie wody nie mieści się w przedziale od 1 do 20 l.");
+            }
+            else
+            {
+                ZapasWody += litry;
+            }
 
+        }
         public override void WykonajAkcje()
         {
             if (ZapasWody < 10)
@@ -42,6 +54,7 @@ namespace ConsoleApp1.lab3
             base.WyswietlStan();
             Console.WriteLine($"Stan wody {Nazwa}: {ZapasWody}");
         }
+      
 
     }
 }

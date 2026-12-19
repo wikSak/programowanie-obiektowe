@@ -5,7 +5,7 @@ using System.Text;
 
 namespace ConsoleApp1.Lab3
 {
-    internal class RobotTransportowy: Robot
+    public class RobotTransportowy: Robot
     {
         public int Ladownosc {  get; private set; }
         public RobotTransportowy(string nazwa, int energiaPoczatkowa, int ladownosc) : base(nazwa, energiaPoczatkowa) { 

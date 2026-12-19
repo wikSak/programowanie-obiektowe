@@ -1,18 +1,19 @@
 ﻿
 using System;
 using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 
 
 namespace ConsoleApp1.lab3
 {
-    internal class Robot
+    public abstract class Robot
     {
         public string Nazwa { get; }
         public int Energia { get; private set; }
         public int LiczbaAkcji { get; private set; }
 
-        public Robot(string nazwa, int energiaPoczatkowa)
+        protected Robot(string nazwa, int energiaPoczatkowa)
         {
 
             if (string.IsNullOrWhiteSpace(nazwa))
@@ -75,18 +76,19 @@ namespace ConsoleApp1.lab3
             LiczbaAkcji++;
             return true;
         } //end
-
-        public virtual void WykonajAkcje()
-        {
-            if (SprobujWykonacAkcje(10))
-            {
-                Console.WriteLine($"{Nazwa}: wykonano kontrolę terenu.");
-            }
-            else
-            {
-                Console.WriteLine($"{Nazwa}: za mało energii na kontrolę terenu.");
-            }
-        }
+        public abstract void WykonajAkcje();
+        //public virtual void WykonajAkcje()
+        //{
+            
+        //    if (SprobujWykonacAkcje(10))
+        //    {
+        //        Console.WriteLine($"{Nazwa}: wykonano kontrolę terenu.");
+        //    }
+        //    else
+        //    {
+        //        Console.WriteLine($"{Nazwa}: za mało energii na kontrolę terenu.");
+        //    }
+        //}
 
     }
 }
