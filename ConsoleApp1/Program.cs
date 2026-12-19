@@ -1,207 +1,177 @@
-﻿using ConsoleApp1.Lab1;
-using ConsoleApp1.Lab2;
-Task1 task1 = new Task1();
-//task1.Run();
+﻿using ConsoleApp1;
+using ConsoleApp1.lab3;
+using ConsoleApp1.Lab3;
+////Task1 task1 = new Task1();
+//////task1.Run();
 
-Task2 task2 = new Task2();
+////Task2 task2 = new Task2();
 
-//task2.RunTask2();
+//////task2.RunTask2();
 
-Task3 task3 = new Task3();
-//task3.ShowNumbers();
-Task4 task4 = new Task4();
-//task4.ShowNumbers();
+////Task3 task3 = new Task3();
+//////task3.ShowNumbers();
+////Task4 task4 = new Task4();
+////task4.ShowNumbers();
 
-Task5 task5 = new Task5();
-//task5.Main();
+//Licz pierwsza = new Licz(10);
+//Licz druga = new Licz(20);
+////pierwsza.Value = 10;
+////druga.Value = 20;
+////Console.WriteLine($"Wartosc pierwszego:{pierwsza.Value}");
+////Console.WriteLine($"Wartosc drugiego:{druga.Value}");
+//Console.WriteLine($"Wartosci poczatkowe:");
+//pierwsza.WyswietlStan();
+//druga.WyswietlStan();
+//pierwsza.Dodaj(5);
+//druga.Odejmij(3);
+//Console.WriteLine("Po wykonaniu operacji:");
+////Console.WriteLine($"Wynik pierwszego:{pierwsza.Value}");
+////Console.WriteLine($"Wynik drugiego:{druga.Value}");
+//pierwsza.WyswietlStan();
+//druga.WyswietlStan();
 
+//Osoba osoba_jeden = new Osoba();
+//osoba_jeden.Imie = "wika";
+//Console.WriteLine(osoba_jeden.Imie);
 
-//---------------------------LAB2-----------------------------------
-//Lab2 zad.1
-//Licz licz1 = new Licz(10);
-//Licz licz2 = new Licz(20);
-
-////licz1.value = 10;
-////licz2.value = 20;
-//licz1.Dodaj(5);
-//licz2.Odejmij(3);
-
-////Console.WriteLine($"Wartość pierwszego elementu: {licz1.value}, wartość drugiego elementu: {licz2.value}");
-
-//licz1.WyswietlStan();
-//licz2.WyswietlStan();
-
-//licz1.Dodaj(-2);
-//licz2.Odejmij(-3);
-//licz1.WyswietlStan();
-//licz2.WyswietlStan();
-//-------------------------------------------------------------------
-//Lab2 zad.2
-////Osoba osoba = new Osoba(" Anna ", "Kowalska", 20);
-////Osoba osoba = new Osoba(null, "Kowalska", 20); 
-//Osoba osoba = new Osoba("Anna", "Kowalska", 20);
-
-//try
-//{
-//    osoba.Imie = " Anna ";
-//}
-//catch (ArgumentException ex)
-//{
-//    Console.WriteLine(ex.Message);
-//}
-
-//try
-//{
-//    osoba.Imie = "A";
-//}
-//catch (ArgumentException ex)
-//{
-//    Console.WriteLine(ex.Message);
-//}
-
-//try
-//{
-//    osoba.Nazwisko = "      ";
-//}
-//catch (ArgumentException ex)
-//{
-//    Console.WriteLine(ex.Message);
-//}
-
-//try
-//{
-//    osoba.Nazwisko = null ;
-//}
-//catch (ArgumentException ex)
-//{
-//    Console.WriteLine(ex.Message);
-//}
-
-//try
-//{
-//    osoba.Wiek = 0;
-//}
-//catch (ArgumentOutOfRangeException ex)
-//{
-//    Console.WriteLine(ex.Message);
-//}
-
-//try
-//{
-//    osoba.Wiek = -5;
-//}
-//catch (ArgumentOutOfRangeException ex)
-//{
-//    Console.WriteLine(ex.Message);
-//}
-
-//osoba.WyswietlInformacje();
-//Osoba osoba2 = new Osoba("A", "K", 0);
-//-------------------------------------------------------------------
-//Lab2 zad.3
-//BankAccount konto = new BankAccount("Jan Kowalski", 1000m);
-//konto.Wplata(500m);
-//konto.Wyplata(200m);
-//Console.WriteLine(konto.Saldo); // wartość: 1300
-
-//try
-//{
-//    konto.Wplata(0);
-//} catch (ArgumentOutOfRangeException ex) {  Console.WriteLine(ex.Message); }
-
-//try
-//{
-//    konto.Wplata(-100m);
-//}
-//catch (ArgumentOutOfRangeException ex) { Console.WriteLine(ex.Message); }
-
-//try
-//{
-//    konto.Wyplata(2000m);
-//}
-//catch (InvalidOperationException ex) { Console.WriteLine(ex.Message); }
-
-//try
-//{
-//    konto.Wyplata(1300m);
-//}
-//catch (InvalidOperationException ex) { Console.WriteLine(ex.Message); }
-
-//Console.WriteLine(konto.Saldo); // wartość: 0
-
-//BankAccount konto1 = new BankAccount("Jan Kowalski", -1000m);
-
-//-------------------------------------------------------------------
-//Lab2 zad.4
-
-//Sumator sumator = new Sumator([1, 2]);
-//Console.WriteLine(sumator.Suma());
-//Console.WriteLine(sumator.SumaPodzielnychPrzez2());
-//Console.WriteLine(sumator.IleElementow());
-//sumator.WypiszWszystkie();
-//sumator.WypiszZakres(2, 1);
-
-//Sumator sumator = new Sumator([1, 2,3,4,-6]);
-//Console.WriteLine(sumator.Suma());
-//Console.WriteLine(sumator.SumaPodzielnychPrzez2());
-//Console.WriteLine(sumator.IleElementow());
-//sumator.WypiszZakres(1, 3);
-//sumator.WypiszZakres(-3, 1);
-//sumator.WypiszZakres(3, 20);
-//sumator.WypiszZakres(8, 12);
-//sumator.WypiszZakres(3, 1);
-
-//Sumator sumator = new Sumator([]);
-//Console.WriteLine(sumator.Suma());
-//Console.WriteLine(sumator.SumaPodzielnychPrzez2());
-//Console.WriteLine(sumator.IleElementow());
-//sumator.WypiszZakres(1, 3);
-//sumator.WypiszZakres(-3, 1);
-//sumator.WypiszZakres(3, 20);
-//sumator.WypiszZakres(8, 12);
-//sumator.WypiszZakres(3, 1);
-
-//int[] zrodlo = { 1, 2, 3 };
-//Sumator sumator = new Sumator(zrodlo);
-//zrodlo[0] = 100;
-//Console.WriteLine(sumator.Suma());
-
-//-------------------------------------------------------------------
-//Lab2 zad.5
-
-Student student = new Student("Wika", "Sak");
-Console.WriteLine($"Średnia: {student.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen: {student.LiczbaOcen}");
-
-student.DodajOcene(3);
-Console.WriteLine($"Średnia: {student.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen: {student.LiczbaOcen}");
-
-student.DodajOcene(4);
-Console.WriteLine($"Średnia: {student.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen: {student.LiczbaOcen}");
-
-try
+Robot[] robots =
 {
-    student.DodajOcene(6);
-} catch (ArgumentOutOfRangeException ex) { 
-    Console.WriteLine(ex.Message);
+    new Robot("Robot 1", 30),
+    new Robot("Robot 2", 90),
+    new Robot("Robot 3", 100)
+};
+
+Console.WriteLine("Stan początkowy floty robotów: ");
+foreach (var item in robots)
+{
+    item.WyswietlStan();
 }
 
-Console.WriteLine($"Średnia: {student.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen: {student.LiczbaOcen}");
+robots[0].Doladuj(100);
 
-Student student2 = new Student("Jakub", "Lizak");
-Console.WriteLine($"Średnia student2: {student2.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen student2: {student2.LiczbaOcen}");
+Console.WriteLine("Stan floty robotów: ");
+foreach (var item in robots)
+{
+    item.WyswietlStan();
+}
 
-student2.DodajOcene(5);
-Console.WriteLine($"Średnia student2: {student2.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen student2: {student2.LiczbaOcen}");
+robots[0].WykonajAkcje();
 
-student2.DodajOcene(3);
-Console.WriteLine($"Średnia student2: {student2.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen student2: {student2.LiczbaOcen}");
+Console.WriteLine("Stan floty robotów: ");
+foreach (var item in robots)
+{
+    item.WyswietlStan();
+}
 
-Console.WriteLine($"Średnia student1: {student.SredniaOcen:F1}");
-Console.WriteLine($"Liczba ocen student1: {student.LiczbaOcen}");
+RobotGasniczy robotGasniczy = new RobotGasniczy("Gasniczy", 60, 80);
+
+robotGasniczy.WykonajAkcje();
+robotGasniczy.WyswietlStan();
+
+RobotPoszukiwawczy robotPoszukiwawczy = new RobotPoszukiwawczy("Poszukiwawczy", 80, 20);
+
+robotPoszukiwawczy.WykonajAkcje();
+
+Robot[] zespol =
+{
+    new Robot("Patrol", 30),
+    new RobotGasniczy("Strazak", 50,20),
+    new RobotPoszukiwawczy("Szukacz", 40, 100),
+    new RobotTransportowy("Transportowiec", 60, 100)
+};
+Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+foreach (var robot in zespol)
+{
+    robot.WyswietlStan();
+}
+Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    robot.WykonajAkcje();
+}
+Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    robot.WyswietlStan();
+}
+Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    robot.WykonajAkcje();
+}
+Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    robot.WyswietlStan();
+}
+Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    try
+    {
+        robot.WykonajAkcje();
+    }
+    catch (ArgumentException ex)
+    {
+        Console.WriteLine(ex.Message);
+    }
+    
+}
+Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+        robot.WyswietlStan();
+}
+
+//SPRAWDZENIE
+Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    try
+    {
+        robot.WykonajAkcje();
+    }
+    catch (ArgumentException ex)
+    {
+        Console.WriteLine(ex.Message);
+    }
+
+}
+Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+
+foreach (var robot in zespol)
+{
+    robot.WyswietlStan();
+}
+
+//foreach (var robot in zespol)
+//{
+//    try
+//    {
+//        robot.Doladuj(1000);
+//    }
+//    catch (ArgumentOutOfRangeException ex) {
+//        Console.WriteLine(ex.Message);
+
+//    }
+//}
+
+//Robot[] zespolBledny =
+//{
+//    new Robot(20, 30),
+//    new RobotGasniczy("Strazak", 50,"20"),
+//    new RobotPoszukiwawczy("Szukacz", 1.54, 100)
+//};
+
+//foreach (var robot in zespol)
+//{
+//    robot.Energia = 50;
+//}
+
