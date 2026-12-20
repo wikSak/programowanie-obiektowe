@@ -2,6 +2,7 @@
 using ConsoleApp1.lab3;
 using ConsoleApp1.Lab3;
 using ConsoleApp1.Lab4;
+using ConsoleApp1.Lab5;
 using System.Reflection.Emit;
 ////Task1 task1 = new Task1();
 //////task1.Run();
@@ -92,82 +93,81 @@ roboty.Add(strazak);
 roboty.Add(szukacz);
 roboty.Add(transport);
 
-Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
-foreach (var robot in roboty)
-{
-    robot.WyswietlStan();
-}
-//1
-Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+//foreach (var robot in roboty)
+//{
+//    robot.WyswietlStan();
+//}
+////1
+//Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    robot.WykonajAkcje();
-}
-Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+//foreach (var robot in roboty)
+//{
+//    robot.WykonajAkcje();
+//}
+//Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    robot.WyswietlStan();
-}
-//2
-Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+//foreach (var robot in roboty)
+//{
+//    robot.WyswietlStan();
+//}
+////2
+//Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    robot.WykonajAkcje();
-}
-Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+//foreach (var robot in roboty)
+//{
+//    robot.WykonajAkcje();
+//}
+//Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    robot.WyswietlStan();
-}
-//3
-Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+//foreach (var robot in roboty)
+//{
+//    robot.WyswietlStan();
+//}
+////3
+//Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    try
-    {
-        robot.WykonajAkcje();
-    }
-    catch (ArgumentException ex)
-    {
-        Console.WriteLine(ex.Message);
-    }
+//foreach (var robot in roboty)
+//{
+//    try
+//    {
+//        robot.WykonajAkcje();
+//    }
+//    catch (ArgumentException ex)
+//    {
+//        Console.WriteLine(ex.Message);
+//    }
     
-}
-Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+//}
+//Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-        robot.WyswietlStan();
-}
+//foreach (var robot in roboty)
+//{
+//        robot.WyswietlStan();
+//}
 //dodanie robota do listy
 roboty.Add(new RobotPatrolowy("Rezerwa", 10));
 
-//4
-Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
+////4
+//Console.WriteLine("\nWYKONANIE AKCJI ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    try
-    {
-        robot.WykonajAkcje();
-    }
-    catch (ArgumentException ex)
-    {
-        Console.WriteLine(ex.Message);
-    }
+//foreach (var robot in roboty)
+//{
+//    try
+//    {
+//        robot.WykonajAkcje();
+//    }
+//    catch (ArgumentException ex)
+//    {
+//        Console.WriteLine(ex.Message);
+//    }
 
-}
-Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
+//}
+//Console.WriteLine("\nSPRAWDZENIE STANU ZESPOŁU");
 
-foreach (var robot in roboty)
-{
-    robot.WyswietlStan();
-}
+//foreach (var robot in roboty)
+//{
+//    robot.WyswietlStan();
+//}
 
 List<IUzupelnialnyWoda> woda = new List<IUzupelnialnyWoda>();
 woda.Add(strazak);
@@ -182,40 +182,40 @@ strazak.WyswietlStan();
 Console.WriteLine($"Zbiornik wody ma {zbiornik.ZapasWody} l zapasu wody.");
 
 
-try
-{
-    strazak.UzupelnijWode(0);
-}
-catch (ArgumentOutOfRangeException ex)
-{
-    Console.WriteLine($"{strazak.Nazwa}: {ex.Message}");
-}
+//try
+//{
+//    strazak.UzupelnijWode(0);
+//}
+//catch (ArgumentOutOfRangeException ex)
+//{
+//    Console.WriteLine($"{strazak.Nazwa}: {ex.Message}");
+//}
 
-try
-{
-    strazak.UzupelnijWode(21);
-}
-catch (ArgumentOutOfRangeException ex)
-{
-    Console.WriteLine($"{strazak.Nazwa}: {ex.Message}");
-}
+//try
+//{
+//    strazak.UzupelnijWode(21);
+//}
+//catch (ArgumentOutOfRangeException ex)
+//{
+//    Console.WriteLine($"{strazak.Nazwa}: {ex.Message}");
+//}
 
-try
-{
-    zbiornik.UzupelnijWode(0);
-}
-catch (ArgumentOutOfRangeException ex)
-{
-    Console.WriteLine($"Zbiornik: {ex.Message}");
-}
-try
-{
-    zbiornik.UzupelnijWode(21);
-}
-catch (ArgumentOutOfRangeException ex)
-{
-    Console.WriteLine($"Zbiornik: {ex.Message}");
-}
+//try
+//{
+//    zbiornik.UzupelnijWode(0);
+//}
+//catch (ArgumentOutOfRangeException ex)
+//{
+//    Console.WriteLine($"Zbiornik: {ex.Message}");
+//}
+//try
+//{
+//    zbiornik.UzupelnijWode(21);
+//}
+//catch (ArgumentOutOfRangeException ex)
+//{
+//    Console.WriteLine($"Zbiornik: {ex.Message}");
+//}
 
 //woda.Add(partol);
 
@@ -264,17 +264,14 @@ catch (ArgumentOutOfRangeException ex)
 //{
 //    robot.Energia = 50;
 //}
-//PYTANIA
-// LaB4
-//1.Dlaczego można utworzyć List<Robot>, chociaż instrukcja new Robot(...) powoduje błąd kompilacji?
-//List<Robot> tworzy jedynie pusty kontener (kolekcję) na referencje do obiektów typu Robot i klas po nim dziedziczących, a nie samą instancję klasy abstrakcyjnej. Klasa abstrakcyjna służy jako wspólny typ bazowy, natomiast tworzenie jej obiektów (new Robot(...)) jest zabronione, ponieważ nie ma ona pełnej implementacji (np. metody WykonajAkcje()).
-//2. Dlaczego WykonajAkcje() jest metodą abstrakcyjną, a WyswietlStan() pozostaje metodą wirtualną?
-//	• WykonajAkcje() jest metodą abstrakcyjną, ponieważ każdy typ robota ma inną specjalizację i wykonuje inne zadanie – nie ma jednej uniwersalnej akcji dla ogólnego robota, więc każda klasa pochodna musi narzucić własną realizację.
-//	• WyswietlStan() jest metodą wirtualną, ponieważ posiada już gotową, domyślną implementację dla wspólnych danych (nazwy, energii, liczby akcji), ale pozwala klasom pochodnym ją nadpisać (override), jeśli chcą dopisać swoje specyficzne informacje (np. zapas wody czy zasięg skanera).
-//3. Jakie operacje można wywołać na robocie gaśniczym przez zmienną typu Robot, a jakie przez IUzupelnialnyWoda?
-//	• Przez zmienną typu Robot dostępne są wyłącznie składowe zdefiniowane w klasie bazowej Robot, czyli właściwości (Nazwa, Energia, LiczbaAkcji) oraz metody WykonajAkcje(), WyswietlStan() i Doladuj(...).
-//	• Przez zmienną typu IUzupelnialnyWoda można wywołać wyłącznie metodę zadeklarowaną w tym interfejsie, czyli UzupelnijWode(int litry) (nie widać wtedy ani ZapasWody, ani metod klasy Robot).
-//4. Dlaczego uzupełnienie wody przez listę serwisową zmienia stan robota widocznego także na liście zespołu?
-//Ponieważ klasy w C# są typami referencyjnymi – obie listy (List<Robot> oraz List<IUzupelnialnyWoda>) przechowują referencje (adresy) wskazujące na dokładnie ten sam obiekt RobotGasniczy w pamięci. Zmiana właściwości obiektu przez jedną referencję jest od razu widoczna przez każdą inną.
-//5. Co daje użycie List<Robot> w scenariuszu, w którym kolejny robot dołącza po trzeciej rundzie?
-//List<Robot> jest kolekcją dynamiczną, dzięki czemu potrafi automatycznie powiększać swój rozmiar w trakcie działania programu za pomocą metody Add() (bez konieczności ręcznego tworzenia nowej, większej tablicy i kopiowania elementów, jak w zwykłej tablicy Robot[]).
+
+CentrumSterowania centrum = new CentrumSterowania(roboty);
+
+Console.WriteLine("\n SPRAWDZENIE RAPORTU");
+
+for (int i = 1; i < 5; i++)
+{
+    RaportRundy raport = centrum.WykonajRunde(i);
+    Console.WriteLine(
+       $"\n Runda {raport.NumerRundy}: \n udane akcje = {raport.UdaneAkacje}\n nieudane próby = {raport.NieudaneProby} \n zużyta energia = {raport.ZuzytaEnergia} \n");
+}

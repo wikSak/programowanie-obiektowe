@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "C:\\programowanie\\programowanie-obiektowe\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab5\\imagazynraportow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab5\\imagazynraportow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab5\\centrumsterowania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab5\\centrumsterowania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab5\\raportrundy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab5\\raportrundy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab4\\robotpatrolowy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab4\\robotpatrolowy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab3\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab3\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab4\\zbiornikwody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab4\\zbiornikwody.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\odpowiedzinapytania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\odpowiedzinapytania.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\consoleapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\consoleapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab3\\robotgasniczy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,22 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab3\\robotposzukiwawczy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab3\\robotposzukiwawczy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab4\\robotpatrolowy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab4\\robotpatrolowy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab4\\iuzupelnialnywoda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab4\\iuzupelnialnywoda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab3\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab3\\robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab3\\robottransportowy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab3\\robottransportowy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab2\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,16 +55,8 @@
       "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab2\\sumator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab1\\task5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab1\\task5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab2\\licz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab2\\licz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab1\\task4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\lab1\\task4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|c:\\programowanie\\programowanie-obiektowe\\consoleapp1\\lab1\\task3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -85,18 +73,18 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 124,
-          "SelectedChildIndex": 0,
+          "DockedWidth": 180,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "ZbiornikWody.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab4\\ZbiornikWody.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab4\\ZbiornikWody.cs",
               "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab4\\ZbiornikWody.cs",
               "RelativeToolTip": "ConsoleApp1\\Lab4\\ZbiornikWody.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T21:50:15.946Z",
               "EditorCaption": "",
@@ -104,7 +92,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "RobotPatrolowy.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab4\\RobotPatrolowy.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab4\\RobotPatrolowy.cs",
@@ -113,11 +101,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T21:24:05.161Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "RobotGasniczy.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\RobotGasniczy.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab3\\RobotGasniczy.cs",
@@ -131,6 +120,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "Robot.cs",
+              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\Robot.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Lab3\\Robot.cs",
+              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\Robot.cs",
+              "RelativeToolTip": "ConsoleApp1\\Lab3\\Robot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T20:10:48.825Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "RobotPoszukiwawczy.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\RobotPoszukiwawczy.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab3\\RobotPoszukiwawczy.cs",
@@ -143,20 +146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Robot.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\Robot.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\Lab3\\Robot.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\Robot.cs",
-              "RelativeToolTip": "ConsoleApp1\\Lab3\\Robot.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAA3wFIAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T20:10:48.825Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "Osoba.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab2\\Osoba.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab2\\Osoba.cs",
@@ -169,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 14,
               "Title": "Task3.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab1\\Task3.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab1\\Task3.cs",
@@ -182,7 +172,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 15,
               "Title": "Task1.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab1\\Task1.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab1\\Task1.cs",
@@ -195,7 +185,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 11,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab2\\Student.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab2\\Student.cs",
@@ -208,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "BankAccount.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab2\\BankAccount.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab2\\BankAccount.cs",
@@ -221,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 13,
               "Title": "Licz.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab2\\Licz.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab2\\Licz.cs",
@@ -234,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 12,
               "Title": "Sumator.cs",
               "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab2\\Sumator.cs",
               "RelativeDocumentMoniker": "ConsoleApp1\\Lab2\\Sumator.cs",
@@ -248,101 +238,63 @@
           ]
         },
         {
-          "DockedWidth": 276,
-          "SelectedChildIndex": 5,
+          "DockedWidth": 220,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Task4.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab1\\Task4.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\Lab1\\Task4.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab1\\Task4.cs",
-              "RelativeToolTip": "ConsoleApp1\\Lab1\\Task4.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "IMagazynRaportow.cs",
+              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab5\\IMagazynRaportow.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Lab5\\IMagazynRaportow.cs",
+              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab5\\IMagazynRaportow.cs",
+              "RelativeToolTip": "ConsoleApp1\\Lab5\\IMagazynRaportow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T09:12:38.801Z",
-              "IsPinned": true,
+              "WhenOpened": "2026-12-20T09:55:35.894Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "OdpowiedziNaPytania.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\OdpowiedziNaPytania.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\OdpowiedziNaPytania.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\OdpowiedziNaPytania.cs",
-              "RelativeToolTip": "ConsoleApp1\\OdpowiedziNaPytania.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Title": "CentrumSterowania.cs",
+              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab5\\CentrumSterowania.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Lab5\\CentrumSterowania.cs",
+              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab5\\CentrumSterowania.cs",
+              "RelativeToolTip": "ConsoleApp1\\Lab5\\CentrumSterowania.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBcAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T22:26:41.497Z",
+              "WhenOpened": "2026-12-20T09:20:19.703Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ConsoleApp1",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\ConsoleApp1.csproj",
-              "RelativeDocumentMoniker": "ConsoleApp1\\ConsoleApp1.csproj",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\ConsoleApp1.csproj",
-              "RelativeToolTip": "ConsoleApp1\\ConsoleApp1.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-19T22:26:28.158Z",
-              "OwnerCaption": "ConsoleApp1"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IUzupelnialnyWoda.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab4\\IUzupelnialnyWoda.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\Lab4\\IUzupelnialnyWoda.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab4\\IUzupelnialnyWoda.cs",
-              "RelativeToolTip": "ConsoleApp1\\Lab4\\IUzupelnialnyWoda.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Title": "RaportRundy.cs",
+              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab5\\RaportRundy.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Lab5\\RaportRundy.cs",
+              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab5\\RaportRundy.cs",
+              "RelativeToolTip": "ConsoleApp1\\Lab5\\RaportRundy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T21:43:07.337Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "RobotTransportowy.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\RobotTransportowy.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\Lab3\\RobotTransportowy.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab3\\RobotTransportowy.cs",
-              "RelativeToolTip": "ConsoleApp1\\Lab3\\RobotTransportowy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T20:57:58.862Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Program.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Program.cs",
-              "RelativeToolTip": "ConsoleApp1\\Program.cs",
-              "ViewState": "AgIAAP0AAAAAAAAAAAAqwAsBAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-18T08:03:10.686Z",
+              "WhenOpened": "2026-12-20T09:15:28.174Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Task5.cs",
-              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab1\\Task5.cs",
-              "RelativeDocumentMoniker": "ConsoleApp1\\Lab1\\Task5.cs",
-              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Lab1\\Task5.cs",
-              "RelativeToolTip": "ConsoleApp1\\Lab1\\Task5.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\programowanie\\programowanie-obiektowe\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAAAAwBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T19:01:27.89Z",
+              "WhenOpened": "2026-10-18T08:03:10.686Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
